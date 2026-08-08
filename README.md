@@ -1,3 +1,15 @@
+# TerraAid AI
+
+> AI-powered satellite disaster intelligence platform.
+
+## 🚀 Live Demo
+
+[**🌐 Open TerraAid AI**](https://hackdemo-zeta.vercel.app)
+
+## 📦 Repository
+
+[View Source Code](https://github.com/krishna-oss-tech/2026_APEX_SIX)
+
 # 2026_APEX_SIX
 Team APEX SIX | HackPreneur '26 official hackathon repository.
 
